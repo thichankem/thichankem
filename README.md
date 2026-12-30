@@ -21,11 +21,11 @@
 
 ### @thichankem
 
-Ở Hà Nội. Chủ yếu làm mấy công cụ xử lý tài liệu cho RAG, web full-stack, app desktop và các bài toán ML / hệ thống (C, Java, Kotlin).
+Based in Hanoi. Mostly building document pipelines for RAG, full-stack web apps, desktop tools, and ML / systems projects in C, Java, and Kotlin.
 
 ---
 
-### Hoạt động & số liệu GitHub
+### Activity & stats
 
 <div align="center">
   <img src="./assets/stats-dashboard.svg" alt="GitHub Stats Dashboard" width="100%" />
@@ -45,7 +45,7 @@
 
 ---
 
-### Bốn mảng chính
+### Focus areas
 
 <div align="center">
   <img src="./assets/architecture-pillars.svg" alt="Engineering Pillars" width="100%" />
@@ -53,75 +53,75 @@
 
 ---
 
-### Dự án nổi bật
+### Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/AI-Banking-Assistant">AI-Banking-Assistant (A-Bank)</a> &nbsp;<code>Python</code> &nbsp;4★</h4>
-      <p>Trợ lý ngân hàng Agentic RAG dùng FastAPI, LangGraph, Qdrant + Okapi BM25 (RRF), kiểm soát phiên bản chính sách theo ngày hiệu lực, 15 công cụ kiểu MCP, guardrails và SSE streaming.</p>
+      <p>Agentic RAG banking assistant built with FastAPI, LangGraph, Qdrant + Okapi BM25 (RRF), effective-date policy versioning, 15 MCP-style tools, guardrails, and SSE streaming with source citations.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/UI-Navigation-Map">UI-Navigation-Map</a> &nbsp;<code>TypeScript</code> &nbsp;<code>MIT</code></h4>
-      <p>Canvas vô cực cho lập trình viên React 19 + Tailwind v4 để vẽ luồng điều hướng màn hình, test tương tác trực tiếp và xuất code thật.</p>
+      <p>Open-source infinite canvas for React 19 and Tailwind v4 developers to map navigation flows, test interactive screens, and ship real code.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/ticketflow">TicketFlow</a> &nbsp;<code>JavaScript</code> &nbsp;<a href="https://ticketflow-opal.vercel.app">Live</a></h4>
-      <p>Nền tảng bán và quản lý vé sự kiện 3 vai trò (người tham dự, ban tổ chức, quản trị sàn) với React, Express, PostgreSQL 17, VietQR / PayOS / VNPay và xuất Excel.</p>
+      <p>Event ticketing platform with three roles (attendee, organizer, platform admin) built on React, Express, and PostgreSQL 17 with VietQR / PayOS / VNPay checkout and Excel reporting.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/DriveSync">DriveSync</a> &nbsp;<code>TypeScript</code> &nbsp;3★</h4>
-      <p>App desktop kiểu GitHub Desktop (Electron + React) kết hợp Git đầy đủ (diff, rebase, cherry-pick, stash) với DVC trên Google Drive, đổi nhiều tài khoản Gmail.</p>
+      <p>GitHub Desktop-style app built with Electron and React, pairing full Git workflows (diff, rebase, cherry-pick, stash) with DVC backed by Google Drive and multi-account Gmail switching.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/Doc2csv">Doc2csv</a> &nbsp;<code>Python</code> &nbsp;3★</h4>
-      <p>Tool đọc PDF, DOCX, DOC, TXT và ảnh (OCR vision) lên tới ~1 triệu từ rồi xuất CSV dạng Alpaca để fine-tune AI bằng Ollama chạy local.</p>
+      <p>Local desktop extractor turning PDF, DOCX, DOC, TXT, and images (via vision OCR) up to ~1M words into Alpaca-style CSV datasets using Ollama, with nothing leaving the machine.</p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/thichankem/recsAmazon">recsAmazon</a> &nbsp;<code>TypeScript</code> &nbsp;<a href="https://recs-amazon.vercel.app">Live</a></h4>
-      <p>Hệ thống gợi ý kép (Collaborative + Content-Based Filtering) trên tập Amazon Reviews 2023, API FastAPI, demo live trên Vercel và test tự động Playwright.</p>
+      <p>Dual recommendation engine (Collaborative + Content-Based Filtering) trained on Amazon Reviews 2023, served via FastAPI with a live Vercel storefront and Playwright tests.</p>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><b>Bộ công cụ xử lý tài liệu cho AI &amp; RAG (Python)</b></summary>
+  <summary><b>Document &amp; RAG toolkit (Python)</b></summary>
   <br />
 
-  | Kho mã | Mô tả |
+  | Repository | Summary |
   | :--- | :--- |
-  | [`pdf-table-flattener`](https://github.com/thichankem/pdf-table-flattener) | Trải phẳng bảng PDF/Word/Excel thành dòng bullet tự mô tả, 100% deterministic (đang ghim) |
-  | [`indexing-document`](https://github.com/thichankem/indexing-document) | Làm sạch PDF/DOCX và chia chunk bám theo mục lục cho hệ thống RAG (đang ghim) |
-  | [`table-figure-statistics`](https://github.com/thichankem/table-figure-statistics) | Quét thư mục Word/PDF thống kê bảng gộp ô, bảng lồng và bảng tràn trang (đang ghim) |
-  | [`SynthaData`](https://github.com/thichankem/SynthaData) | Sinh dữ liệu tổng hợp có kiểm duyệt QA liên tục và khử trùng lặp vector 3 cấp |
-  | [`spreadProfit`](https://github.com/thichankem/spreadProfit) | App theo dõi danh mục vàng, bạc, bạch kim và đa tài sản offline-first (Tkinter + Matplotlib) |
+  | [`pdf-table-flattener`](https://github.com/thichankem/pdf-table-flattener) | Flattens PDF/Word/Excel tables into self-describing bullet lines, 100% deterministic (pinned) |
+  | [`indexing-document`](https://github.com/thichankem/indexing-document) | Cleans PDF/DOCX documents and chunks them along their outline for RAG (pinned) |
+  | [`table-figure-statistics`](https://github.com/thichankem/table-figure-statistics) | Scans folders of Word/PDF files for merged cells, nested tables, and page-breaking tables (pinned) |
+  | [`SynthaData`](https://github.com/thichankem/SynthaData) | Synthetic data generator with continuous QA validation and 3-tier vector deduplication |
+  | [`spreadProfit`](https://github.com/thichankem/spreadProfit) | Offline-first gold, silver, and multi-asset portfolio tracker using moving average cost basis |
 
 </details>
 
 <details>
-  <summary><b>ML, Nghiên cứu &amp; Nền tảng Hệ thống (HUST)</b></summary>
+  <summary><b>ML, research &amp; CS coursework (HUST)</b></summary>
   <br />
 
-  | Kho mã | Ngôn ngữ | Nội dung |
+  | Repository | Language | Notes |
   | :--- | :--- | :--- |
-  | [`IT3190 TrashNet`](https://github.com/thichankem/IT3190-Nhap-mon-hoc-may-va-khai-pha-du-lieu) | Jupyter / Python | So sánh Baseline CNN, ResNet-18 và PCA+KNN phân loại rác thải 6 lớp (2★) |
-  | [`GR1-NLPwithDL`](https://github.com/thichankem/GR1-NLPwithDL) | Jupyter | Đồ án nghiên cứu xử lý ngôn ngữ tự nhiên bằng học sâu (3★, đang ghim) |
-  | [`GR1-ML-DL`](https://github.com/thichankem/GR1-ML-DL) | Jupyter | Thực nghiệm học máy và học sâu học phần GR1 (3★) |
-  | [`SIM-1-MIMO-GWO-algorithm`](https://github.com/thichankem/SIM-1-MIMO-GWO-algorithm) | MATLAB | Mô phỏng bài toán MIMO và các biến thể tối ưu bầy sói xám GWO (3★) |
-  | [`IT4785 Mobile`](https://github.com/thichankem/IT4785-lap-trinh-di-dong) | Kotlin | Chuỗi bài học và Lab Lập trình thiết bị di động Android |
-  | [`IT3323 Compilers`](https://github.com/thichankem/IT3323-Thuc-hanh-chuong-trinh-dich) | C | Thực hành môn Chương trình dịch |
-  | [`IT4062 Networks`](https://github.com/thichankem/IT4062-Thuc-hanh-lap-trinh-mang) | C | 12 bài tập thực hành Lập trình mạng (socket, client-server) |
-  | [`IT3103 Aimsproject`](https://github.com/thichankem/IT3103-Lap-trinh-huong-doi-tuong-OOP-Aimsproject) | Java | Dự án OOP đầu tiên trên GitHub từ 02/2025 (2★) |
+  | [`IT3190 TrashNet`](https://github.com/thichankem/IT3190-Nhap-mon-hoc-may-va-khai-pha-du-lieu) | Jupyter / Python | Benchmarks Baseline CNN, ResNet-18, and PCA+KNN for 6-class waste classification (2★) |
+  | [`GR1-NLPwithDL`](https://github.com/thichankem/GR1-NLPwithDL) | Jupyter | NLP with deep learning experiments (3★, pinned) |
+  | [`GR1-ML-DL`](https://github.com/thichankem/GR1-ML-DL) | Jupyter | Machine learning and deep learning notebooks (3★) |
+  | [`SIM-1-MIMO-GWO-algorithm`](https://github.com/thichankem/SIM-1-MIMO-GWO-algorithm) | MATLAB | MIMO communications simulations with Grey Wolf Optimizer variants (3★) |
+  | [`IT4785 Mobile`](https://github.com/thichankem/IT4785-lap-trinh-di-dong) | Kotlin | Android mobile programming lessons and labs |
+  | [`IT3323 Compilers`](https://github.com/thichankem/IT3323-Thuc-hanh-chuong-trinh-dich) | C | Compiler construction lab exercises |
+  | [`IT4062 Networks`](https://github.com/thichankem/IT4062-Thuc-hanh-lap-trinh-mang) | C | 12 network programming labs (sockets, client-server) |
+  | [`IT3103 Aimsproject`](https://github.com/thichankem/IT3103-Lap-trinh-huong-doi-tuong-OOP-Aimsproject) | Java | First GitHub OOP project from Feb 2025 (2★) |
 
 </details>
 
 ---
 
-### Công nghệ thường dùng
+### Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0b132b?style=flat-square&logo=python&logoColor=38bdf8" alt="Python" />

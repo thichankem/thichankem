@@ -86,15 +86,11 @@ def build_font_css(include_display: bool = True, include_mono: bool = True) -> s
         )
 
     if include_display:
-        add_face("Chakra Petch", "500", "chakra-petch-vietnamese-500.woff2", VI_RANGE)
         add_face("Chakra Petch", "500", "chakra-petch-latin-500.woff2", LATIN_RANGE)
-        add_face("Chakra Petch", "700", "chakra-petch-vietnamese-700.woff2", VI_RANGE)
         add_face("Chakra Petch", "700", "chakra-petch-latin-700.woff2", LATIN_RANGE)
 
     if include_mono:
-        add_face("IBM Plex Mono", "400", "ibm-plex-mono-vietnamese-400.woff2", VI_RANGE)
         add_face("IBM Plex Mono", "400", "ibm-plex-mono-latin-400.woff2", LATIN_RANGE)
-        add_face("IBM Plex Mono", "600", "ibm-plex-mono-vietnamese-600.woff2", VI_RANGE)
         add_face("IBM Plex Mono", "600", "ibm-plex-mono-latin-600.woff2", LATIN_RANGE)
 
     return "\n      ".join(rules)
@@ -343,7 +339,7 @@ def render_hero_banner(s: dict, fonts_both: str) -> str:
       <text x="56" y="142" font-family="{FONT_DISPLAY}" font-size="72" font-weight="700" fill="#ffffff" letter-spacing="0.5">thichankem</text>
 
       <text x="56" y="185" font-family="{FONT_DISPLAY}" font-size="21" font-weight="500" fill="#cbd5e8">
-        Công cụ RAG, web full-stack, app desktop &amp; hệ thống C / Kotlin
+        RAG tools, full-stack web, desktop apps &amp; C / Kotlin systems
       </text>
 
       <rect x="56" y="209" width="380" height="3" rx="1.5" fill="url(#accentBar)"/>
@@ -372,10 +368,10 @@ def render_hero_banner(s: dict, fonts_both: str) -> str:
 
 def render_stats_dashboard(s: dict, fonts_both: str) -> str:
     cards = [
-        ("ĐÓNG GÓP NĂM QUA", fmt_int(s["total_contributions"]), f"{s['active_days']} / {s['total_days']} ngày hoạt động", "#38bdf8", 100),
-        ("COMMITS ĐÃ ĐẨY", fmt_int(s["commits"]), f"{s['prs']} PRs  •  {s['repos_created']} repo mới", "#60a5fa", 74),
-        ("CHUỖI DÀI NHẤT", f"{s['longest_streak']}d", f"Chuỗi hiện tại: {s['current_streak']} ngày", "#2dd4bf", min(100, round(s["longest_streak"] * 2.8))),
-        ("NGÀY ĐỈNH ĐIỂM", fmt_int(s["peak_count"]), fmt_short_date(s["peak_date"]), "#f5b014", 86),
+        ("CONTRIBUTIONS (1Y)", fmt_int(s["total_contributions"]), f"{s['active_days']} / {s['total_days']} active days", "#38bdf8", 100),
+        ("COMMITS PUSHED", fmt_int(s["commits"]), f"{s['prs']} PRs  •  {s['repos_created']} new repos", "#60a5fa", 74),
+        ("LONGEST STREAK", f"{s['longest_streak']}d", f"Current streak: {s['current_streak']} days", "#2dd4bf", min(100, round(s["longest_streak"] * 2.8))),
+        ("PEAK DAY", fmt_int(s["peak_count"]), fmt_short_date(s["peak_date"]), "#f5b014", 86),
     ]
     parts = []
     for i, (label, val, sub, color, pct) in enumerate(cards):
@@ -462,7 +458,7 @@ def render_momentum_chart(s: dict, fonts_both: str) -> str:
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="251" rx="16" fill="#0b132b" stroke="#233765" stroke-width="1"/>
-  <text x="32" y="34" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">Nhịp đóng góp 12 tháng gần nhất</text>
+  <text x="32" y="34" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">12-month contribution pace</text>
   <text x="1168" y="34" text-anchor="end" font-family="{FONT_MONO}" font-size="11.5" fill="#94a3b8">Updated {html.escape(s['last_date'])}</text>
   {''.join(grid)}
   <path d="{area_d}" fill="url(#areaGrad)"/>
@@ -515,15 +511,15 @@ def render_languages_card(s: dict, fonts_both: str) -> str:
     </style>
   </defs>
   <rect x="0.5" y="0.5" width="1199" height="237" rx="16" fill="#0b132b" stroke="#233765" stroke-width="1"/>
-  <text x="32" y="38" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">Tỷ trọng mã nguồn thực viết</text>
-  <text x="32" y="59" font-family="{FONT_DISPLAY}" font-size="13" font-weight="500" fill="#94a3b8">Đã loại ảnh base64 nhúng trong file .ipynb</text>
+  <text x="32" y="38" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">Actual code share</text>
+  <text x="32" y="59" font-family="{FONT_DISPLAY}" font-size="13" font-weight="500" fill="#94a3b8">Excludes embedded .ipynb images</text>
   <g clip-path="url(#stackClip)">{''.join(segments)}</g>
   {''.join(legend)}
 
   <line x1="598" y1="26" x2="598" y2="212" stroke="#233765" stroke-width="1"/>
 
-  <text x="640" y="38" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">Ngôn ngữ chính ({s['public_repos']} repo)</text>
-  <text x="640" y="59" font-family="{FONT_DISPLAY}" font-size="13" font-weight="500" fill="#94a3b8">Bao gồm repo ML/DL notebook &amp; hệ thống học thuật</text>
+  <text x="640" y="38" font-family="{FONT_DISPLAY}" font-size="19" font-weight="700" fill="#ffffff">Primary language ({s['public_repos']} repos)</text>
+  <text x="640" y="59" font-family="{FONT_DISPLAY}" font-size="13" font-weight="500" fill="#94a3b8">Includes ML/DL notebooks &amp; coursework</text>
   {''.join(repo_bars)}
 </svg>
 """
