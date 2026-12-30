@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="thichankem GitHub Profile Banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="52%" stop-color="#0d1838"/>
+      <stop offset="100%" stop-color="#132654"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="76%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.48"/>
+      <stop offset="55%" stop-color="#1d4ed8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0d1838" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="14%" cy="90%" r="36%">
+      <stop offset="0%" stop-color="#f5b014" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070d1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#f5b014"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#93b4f0" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect x="0.5" y="0.5" width="1199" height="309" rx="18"/>
+    </clipPath>
+    <style>
+      .pulse { animation: pulse 3.2s ease-in-out infinite; }
+      .pulse-delay { animation: pulse 3.2s ease-in-out 1.4s infinite; }
+      .orbit-slow { transform-origin: 930px 155px; animation: spin 38s linear infinite; }
+      .orbit-rev { transform-origin: 930px 155px; animation: spinRev 28s linear infinite; }
+      .signal { stroke-dasharray: 8 10; animation: flow 10s linear infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes flow { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="310" fill="url(#bg)"/>
+    <rect width="1200" height="310" fill="url(#grid)"/>
+    <rect width="1200" height="310" fill="url(#glowBlue)"/>
+    <rect width="1200" height="310" fill="url(#glowAmber)"/>
+
+    <!-- Orbital Blueprint Constellation -->
+    <g opacity="0.9">
+      <circle cx="930" cy="155" r="118" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.2"/>
+      <circle cx="930" cy="155" r="82" fill="none" stroke="#60a5fa" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 6"/>
+      <circle cx="930" cy="155" r="46" fill="none" stroke="#f5b014" stroke-opacity="0.25" stroke-width="1.1"/>
+
+      <!-- Crosshair drafting lines -->
+      <line x1="780" y1="155" x2="1080" y2="155" stroke="#93b4f0" stroke-opacity="0.12" stroke-width="1"/>
+      <line x1="930" y1="22" x2="930" y2="288" stroke="#93b4f0" stroke-opacity="0.12" stroke-width="1"/>
+
+      <!-- Connecting data edges -->
+      <g class="signal" fill="none" stroke-width="1.3">
+        <path d="M 930 155 L 845 88 L 998 78 Z" stroke="#38bdf8" stroke-opacity="0.45"/>
+        <path d="M 930 155 L 1034 198 L 870 232 Z" stroke="#f5b014" stroke-opacity="0.42"/>
+      </g>
+
+      <!-- Rotating orbit rings with nodes -->
+      <g class="orbit-slow">
+        <circle cx="1048" cy="155" r="5" fill="#38bdf8"/>
+        <circle cx="812" cy="155" r="4" fill="#2dd4bf"/>
+        <circle cx="930" cy="37" r="4.5" fill="#f5b014"/>
+      </g>
+      <g class="orbit-rev">
+        <circle cx="930" cy="73" r="3.5" fill="#60a5fa"/>
+        <circle cx="1002" cy="196" r="4" fill="#38bdf8"/>
+      </g>
+
+      <!-- Core Hub -->
+      <circle cx="930" cy="155" r="24" fill="#0d1838" stroke="#38bdf8" stroke-width="2"/>
+      <circle class="pulse" cx="930" cy="155" r="10" fill="#f5b014"/>
+
+      <!-- Floating Domain Pills -->
+      <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600">
+        <rect x="752" y="64" width="114" height="24" rx="12" fill="#0b1530" stroke="#38bdf8" stroke-opacity="0.55"/>
+        <circle cx="766" cy="76" r="3.5" fill="#38bdf8"/>
+        <text x="776" y="80" fill="#e0f2fe">AI &amp; RAG</text>
+
+        <rect x="990" y="54" width="132" height="24" rx="12" fill="#0b1530" stroke="#60a5fa" stroke-opacity="0.55"/>
+        <circle cx="1004" cy="66" r="3.5" fill="#60a5fa"/>
+        <text x="1014" y="70" fill="#dbeafe">Full-Stack</text>
+
+        <rect x="758" y="220" width="128" height="24" rx="12" fill="#0b1530" stroke="#f5b014" stroke-opacity="0.6"/>
+        <circle cx="772" cy="232" r="3.5" fill="#f5b014"/>
+        <text x="782" y="236" fill="#fef3c7">ML &amp; Research</text>
+
+        <rect x="996" y="206" width="132" height="24" rx="12" fill="#0b1530" stroke="#2dd4bf" stroke-opacity="0.55"/>
+        <circle cx="1010" cy="218" r="3.5" fill="#2dd4bf"/>
+        <text x="1020" y="222" fill="#ccfbf1">C / Kotlin</text>
+      </g>
+    </g>
+
+    <!-- Left Content -->
+    <g>
+      <rect x="56" y="48" width="234" height="28" rx="14" fill="#13244c" stroke="#38bdf8" stroke-opacity="0.38"/>
+      <circle class="pulse" cx="73" cy="62" r="4" fill="#2dd4bf"/>
+      <text x="86" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#cbd5e8">HANOI, VN  |  21.03N 105.85E</text>
+
+      <text x="56" y="142" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="68" font-weight="800" fill="#ffffff" letter-spacing="-2.5">thichankem</text>
+
+      <text x="56" y="184" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" fill="#cbd5e8">
+        Xây hệ thống từ trợ lý Agentic RAG đến trình biên dịch C
+      </text>
+
+      <rect x="56" y="208" width="380" height="3" rx="1.5" fill="url(#accentBar)"/>
+
+      <!-- Compact live chips -->
+      <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="600">
+        <rect x="56" y="232" width="182" height="32" rx="8" fill="#0f1d40" stroke="#2c457d"/>
+        <text x="72" y="253" fill="#38bdf8">1,306</text>
+        <text x="122" y="253" fill="#94a3b8" font-weight="400">contribs / yr</text>
+
+        <rect x="250" y="232" width="142" height="32" rx="8" fill="#0f1d40" stroke="#2c457d"/>
+        <text x="266" y="253" fill="#f5b014">26</text>
+        <text x="292" y="253" fill="#94a3b8" font-weight="400">public repos</text>
+
+        <rect x="404" y="232" width="108" height="32" rx="8" fill="#0f1d40" stroke="#2c457d"/>
+        <text x="420" y="253" fill="#2dd4bf">30</text>
+        <text x="446" y="253" fill="#94a3b8" font-weight="400">stars</text>
+      </g>
+    </g>
+
+    <!-- Crisp bottom hairline -->
+    <rect x="0" y="307" width="1200" height="3" fill="url(#accentBar)" opacity="0.65"/>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="309" rx="18" fill="none" stroke="#27407a" stroke-width="1"/>
+</svg>

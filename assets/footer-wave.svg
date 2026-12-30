@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="fw" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="50%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f5b014" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="90" rx="14" fill="#0b132b" stroke="#233765" stroke-width="1"/>
+  <path d="M 0 58 C 180 18, 360 88, 600 44 C 840 0, 1020 74, 1200 32 L 1200 90 L 0 90 Z" fill="url(#fw)" opacity="0.55"/>
+  <path d="M 0 60 C 200 24, 380 84, 600 46 C 820 8, 1000 70, 1200 36" fill="none" stroke="url(#fw2)" stroke-width="2.2"/>
+  <text x="600" y="64" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#cbd5e8">
+    @thichankem  |  Hanoi, Vietnam  |  Open to AI, RAG &amp; Full-Stack collaboration
+  </text>
+</svg>
